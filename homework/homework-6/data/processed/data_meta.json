@@ -1,0 +1,33 @@
+{
+  "dataset": "Salesforce/wikitext",
+  "config": "wikitext-2-raw-v1",
+  "vocab_size": 8192,
+  "context_length": 256,
+  "eos_token": "<|endoftext|>",
+  "eos_id": 0,
+  "dtype": "uint16",
+  "tokenizer_sha256": "2a71474793824473859afb83884c4f34abda72ef187eccdf569345760b3e1e73",
+  "splits": {
+    "train": {
+      "num_source_tokens": 2694416,
+      "num_windows": 10525,
+      "num_input_positions": 2694400,
+      "num_used_source_tokens": 2694401,
+      "num_unused_tail_tokens": 15
+    },
+    "validation": {
+      "num_source_tokens": 284268,
+      "num_windows": 1110,
+      "num_input_positions": 284160,
+      "num_used_source_tokens": 284161,
+      "num_unused_tail_tokens": 107
+    },
+    "test": {
+      "num_source_tokens": 325613,
+      "num_windows": 1271,
+      "num_input_positions": 325376,
+      "num_used_source_tokens": 325377,
+      "num_unused_tail_tokens": 236
+    }
+  }
+}

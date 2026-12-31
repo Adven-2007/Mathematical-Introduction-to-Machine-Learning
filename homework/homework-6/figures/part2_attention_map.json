@@ -1,0 +1,66 @@
+{
+  "checkpoint": "/Users/adven/Desktop/Mathematical-Introduction-to-ML/homework/homework-6/runs/baseline/checkpoint.pt",
+  "text": "Aquaculture systems for H. gammarus are under development , and production rates are still very low .",
+  "tokens": [
+    "A",
+    "qu",
+    "ac",
+    "ult",
+    "ure",
+    "\u0120systems",
+    "\u0120for",
+    "\u0120H",
+    ".",
+    "\u0120g",
+    "am",
+    "mar",
+    "us",
+    "\u0120are",
+    "\u0120under",
+    "\u0120development",
+    "\u0120,",
+    "\u0120and",
+    "\u0120production",
+    "\u0120rates",
+    "\u0120are",
+    "\u0120still",
+    "\u0120very",
+    "\u0120low",
+    "\u0120."
+  ],
+  "layer_one_based": 2,
+  "head_one_based": 2,
+  "num_tokens": 25,
+  "future_weight_max": 0.0,
+  "row_sum_min": 0.9999999403953552,
+  "row_sum_max": 1.0000001192092896,
+  "mean_self_attention": 0.19752298295497894,
+  "mean_previous_token_attention": 0.33612895011901855,
+  "top_attended_keys": [
+    {
+      "position": 0,
+      "token": "A",
+      "mean_weight": 0.12737619876861572
+    },
+    {
+      "position": 8,
+      "token": ".",
+      "mean_weight": 0.08446989953517914
+    },
+    {
+      "position": 13,
+      "token": "\u0120are",
+      "mean_weight": 0.07760871201753616
+    },
+    {
+      "position": 20,
+      "token": "\u0120are",
+      "mean_weight": 0.07299403846263885
+    },
+    {
+      "position": 5,
+      "token": "\u0120systems",
+      "mean_weight": 0.06354274600744247
+    }
+  ]
+}

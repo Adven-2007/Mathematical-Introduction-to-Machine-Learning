@@ -1,0 +1,7 @@
+# Versions used on macOS arm64 with Python 3.14.7.
+torch==2.15.0
+numpy==2.5.5
+matplotlib==3.11.2
+tokenizers==0.23.3
+datasets==5.2.0
+tqdm==4.70.2

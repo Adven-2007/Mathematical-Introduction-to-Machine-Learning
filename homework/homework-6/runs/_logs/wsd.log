@@ -1,0 +1,85 @@
+device: mps seed: 42
+trainable parameters: 3,671,296
+schedule: {'name': 'wsd', 'warmup_steps': 132, 'peak_lr': 0.001, 'first_lr': 7.575757575757576e-06, 'max_lr': 0.001, 'final_lr': 0.0, 'decay_steps': 526, 'stable_steps': 1973}
+step 0 | val_ce 9.0639
+step 50/2631 | tokens 51,200 | lr 0.000378788 | train_ce 7.4567 | elapsed 7.8s
+step 100/2631 | tokens 102,400 | lr 0.000757576 | train_ce 6.9036 | elapsed 10.5s
+step 100 | val_ce 6.9413
+step 150/2631 | tokens 153,600 | lr 0.001 | train_ce 6.6678 | elapsed 17.1s
+step 200/2631 | tokens 204,800 | lr 0.001 | train_ce 6.5290 | elapsed 19.9s
+step 200 | val_ce 6.5138
+step 250/2631 | tokens 256,000 | lr 0.001 | train_ce 6.1512 | elapsed 26.9s
+step 300/2631 | tokens 307,200 | lr 0.001 | train_ce 6.2494 | elapsed 29.8s
+step 300 | val_ce 6.2562
+step 350/2631 | tokens 358,400 | lr 0.001 | train_ce 6.2167 | elapsed 37.0s
+step 400/2631 | tokens 409,600 | lr 0.001 | train_ce 6.1201 | elapsed 39.9s
+step 400 | val_ce 6.1178
+step 450/2631 | tokens 460,800 | lr 0.001 | train_ce 5.9640 | elapsed 47.1s
+step 500/2631 | tokens 512,000 | lr 0.001 | train_ce 6.0392 | elapsed 50.1s
+step 500 | val_ce 6.0380
+step 550/2631 | tokens 563,200 | lr 0.001 | train_ce 6.0192 | elapsed 57.3s
+step 600/2631 | tokens 614,400 | lr 0.001 | train_ce 6.0320 | elapsed 60.2s
+step 600 | val_ce 5.9359
+step 650/2631 | tokens 665,600 | lr 0.001 | train_ce 5.8769 | elapsed 67.5s
+step 700/2631 | tokens 716,800 | lr 0.001 | train_ce 5.7961 | elapsed 70.6s
+step 700 | val_ce 5.8820
+step 750/2631 | tokens 768,000 | lr 0.001 | train_ce 5.7429 | elapsed 78.0s
+step 800/2631 | tokens 819,200 | lr 0.001 | train_ce 5.6558 | elapsed 81.1s
+step 800 | val_ce 5.8249
+step 850/2631 | tokens 870,400 | lr 0.001 | train_ce 5.8515 | elapsed 88.5s
+step 900/2631 | tokens 921,600 | lr 0.001 | train_ce 5.7818 | elapsed 91.6s
+step 900 | val_ce 5.7422
+step 950/2631 | tokens 972,800 | lr 0.001 | train_ce 5.8180 | elapsed 99.1s
+step 1000/2631 | tokens 1,024,000 | lr 0.001 | train_ce 5.7307 | elapsed 102.1s
+step 1000 | val_ce 5.6855
+step 1050/2631 | tokens 1,075,200 | lr 0.001 | train_ce 5.8034 | elapsed 109.6s
+step 1100/2631 | tokens 1,126,400 | lr 0.001 | train_ce 5.5440 | elapsed 112.7s
+step 1100 | val_ce 5.6416
+step 1150/2631 | tokens 1,177,600 | lr 0.001 | train_ce 5.5027 | elapsed 120.2s
+step 1200/2631 | tokens 1,228,800 | lr 0.001 | train_ce 5.3549 | elapsed 123.2s
+step 1200 | val_ce 5.5919
+step 1250/2631 | tokens 1,280,000 | lr 0.001 | train_ce 5.5365 | elapsed 130.7s
+step 1300/2631 | tokens 1,331,200 | lr 0.001 | train_ce 5.5305 | elapsed 135.5s
+step 1300 | val_ce 5.5467
+step 1350/2631 | tokens 1,382,400 | lr 0.001 | train_ce 5.4692 | elapsed 142.7s
+step 1400/2631 | tokens 1,433,600 | lr 0.001 | train_ce 5.5306 | elapsed 145.7s
+step 1400 | val_ce 5.5248
+step 1450/2631 | tokens 1,484,800 | lr 0.001 | train_ce 5.3333 | elapsed 153.1s
+step 1500/2631 | tokens 1,536,000 | lr 0.001 | train_ce 5.3682 | elapsed 156.1s
+step 1500 | val_ce 5.5013
+step 1550/2631 | tokens 1,587,200 | lr 0.001 | train_ce 5.4624 | elapsed 163.6s
+step 1600/2631 | tokens 1,638,400 | lr 0.001 | train_ce 5.4403 | elapsed 166.7s
+step 1600 | val_ce 5.4351
+step 1650/2631 | tokens 1,689,600 | lr 0.001 | train_ce 5.3966 | elapsed 174.2s
+step 1700/2631 | tokens 1,740,800 | lr 0.001 | train_ce 5.5130 | elapsed 177.3s
+step 1700 | val_ce 5.4191
+step 1750/2631 | tokens 1,792,000 | lr 0.001 | train_ce 5.4755 | elapsed 184.7s
+step 1800/2631 | tokens 1,843,200 | lr 0.001 | train_ce 5.1570 | elapsed 187.8s
+step 1800 | val_ce 5.3884
+step 1850/2631 | tokens 1,894,400 | lr 0.001 | train_ce 5.2637 | elapsed 195.4s
+step 1900/2631 | tokens 1,945,600 | lr 0.001 | train_ce 5.1094 | elapsed 198.5s
+step 1900 | val_ce 5.3764
+step 1950/2631 | tokens 1,996,800 | lr 0.001 | train_ce 5.1819 | elapsed 206.0s
+step 2000/2631 | tokens 2,048,000 | lr 0.001 | train_ce 5.1795 | elapsed 209.1s
+step 2000 | val_ce 5.3506
+step 2050/2631 | tokens 2,099,200 | lr 0.001 | train_ce 5.2399 | elapsed 216.6s
+step 2100/2631 | tokens 2,150,400 | lr 0.001 | train_ce 5.2860 | elapsed 219.8s
+step 2100 | val_ce 5.3471
+step 2150/2631 | tokens 2,201,600 | lr 0.000982049 | train_ce 5.1967 | elapsed 227.3s
+step 2200/2631 | tokens 2,252,800 | lr 0.000921651 | train_ce 5.5383 | elapsed 230.4s
+step 2200 | val_ce 5.3162
+step 2250/2631 | tokens 2,304,000 | lr 0.000823929 | train_ce 5.4015 | elapsed 237.9s
+step 2300/2631 | tokens 2,355,200 | lr 0.000697532 | train_ce 5.1222 | elapsed 241.0s
+step 2300 | val_ce 5.2620
+step 2350/2631 | tokens 2,406,400 | lr 0.00055365 | train_ce 5.1132 | elapsed 248.5s
+step 2400/2631 | tokens 2,457,600 | lr 0.000405019 | train_ce 5.2405 | elapsed 251.6s
+step 2400 | val_ce 5.2028
+step 2450/2631 | tokens 2,508,800 | lr 0.000264796 | train_ce 5.1114 | elapsed 259.2s
+step 2500/2631 | tokens 2,560,000 | lr 0.000145392 | train_ce 4.6491 | elapsed 262.3s
+step 2500 | val_ce 5.1531
+step 2550/2631 | tokens 2,611,200 | lr 5.73788e-05 | train_ce 5.0340 | elapsed 269.8s
+step 2600/2631 | tokens 2,662,400 | lr 8.54576e-06 | train_ce 5.2938 | elapsed 272.9s
+step 2600 | val_ce 5.1352
+step 2631/2631 | tokens 2,694,144 | lr 0 | train_ce 5.1101 | elapsed 279.3s
+step 2631 | val_ce 5.1350
+saved: /Users/adven/Desktop/Mathematical-Introduction-to-ML/homework/homework-6/runs/wsd
